@@ -1,25 +1,23 @@
 /* ============================================================
-   網頁資料敘事｜D 捲動式（Scrollytelling）樣式
+   網頁資料敘事｜D 捲動式（Scrollytelling）樣式（少子化微調版）
    斷點：
      桌機   1024px 以上：左圖右文（3:2）
      平板   768–1023px：左圖右文（1:1）
      手機   767px 以下 ：圖表固定在上方，文字卡片在下方捲動
    ============================================================ */
 
-/* ✏️ 顏色與字體：先決定一個強調色，其他盡量用灰階 */
 :root {
   --ink: #1f2328;
   --ink-soft: #5b636d;
   --bg: #ffffff;
-  --bg-alt: #f5f6f8;
+  --bg-alt: #f3f5f8;
   --line: #d8dde3;
-  --accent: #d9480f;
+  --accent: #1d4ed8; /* 若想維持原本橘紅可改回 #d9480f */
   --radius: 10px;
   --max-text: 680px;
   --font: "PingFang TC", "Noto Sans TC", "Microsoft JhengHei", system-ui, sans-serif;
 }
 
-/* ---------- 基本設定 ---------- */
 *,
 *::before,
 *::after {
@@ -125,9 +123,8 @@ a {
 }
 
 /* ------------------------------------------------------------
-   ① Hero 替代版：大圖＋大標＋小標
+   ① Hero 替代版：大圖／影片＋大標＋小標
    使用方式：<header class="hero hero--image">
-   圖片放在 images/ 資料夾；--focus 可調整裁切時保留的焦點
    ------------------------------------------------------------ */
 .hero--image {
   position: relative;
@@ -146,7 +143,8 @@ a {
   margin: 0;
 }
 
-.hero-media img {
+.hero-media img,
+.hero-media video {
   display: block;
   width: 100%;
   height: 100%;
@@ -154,15 +152,6 @@ a {
   object-position: var(--focus, center);
 }
 
-.hero-media video{
-    display: block;
-    width: 100%;
-    height: 100%;
-    object-fit: cover;
-    object-position: var(--focus, center);
-}
-
-/* 下方漸層：讓白色文字在任何圖片上都讀得清楚 */
 .hero--image::after {
   content: "";
   position: absolute;
@@ -208,7 +197,6 @@ a {
   color: rgba(255, 255, 255, 0.8);
 }
 
-/* 圖片來源標示 */
 .hero-credit {
   position: absolute;
   right: 16px;
@@ -307,7 +295,6 @@ a {
   padding: 0 24px;
 }
 
-/* 固定的圖表區 */
 .graphic {
   position: sticky;
   top: 0;
@@ -320,7 +307,6 @@ a {
   gap: 16px;
 }
 
-/* 進度指示 */
 .progress {
   display: flex;
   flex-wrap: wrap;
@@ -350,7 +336,6 @@ a {
   color: #fff;
 }
 
-/* 三張圖疊在同一個位置，只顯示目前這一張 */
 .graphic-stack {
   display: grid;
 }
@@ -360,15 +345,16 @@ a {
   transition: opacity 0.5s ease, visibility 0.5s ease;
 }
 
-/* 有 JS 時才隱藏非目前的圖；JS 沒載入時三張圖會依序排列 */
 .js .chart-slot {
   opacity: 0;
   visibility: hidden;
+  pointer-events: none;
 }
 
 .js .chart-slot.is-active {
   opacity: 1;
   visibility: visible;
+  pointer-events: auto;
 }
 
 .chart-kicker {
@@ -378,7 +364,6 @@ a {
   margin-bottom: 8px;
 }
 
-/* 圖表外框：預設 4:3，可用 style="--ratio: 16 / 9" 調整 */
 .chart-frame {
   position: relative;
   width: 100%;
@@ -389,17 +374,16 @@ a {
   overflow: hidden;
 }
 
-.chart-frame iframe {
+.chart-frame iframe,
+.chart-frame img {
   position: absolute;
   inset: 0;
   width: 100%;
   height: 100%;
   border: 0;
+  object-fit: contain;
 }
 
-/* 高度自動（Datawrapper 用）：外框不固定比例，高度跟著圖表實際高度
-   使用方式：class="chart-frame chart-frame--auto"
-   初始高度 400px，圖表載入後由 js/main.js 依 Datawrapper 回傳的高度調整 */
 .chart-frame--auto {
   aspect-ratio: auto;
   max-height: none;
@@ -410,7 +394,6 @@ a {
   height: 400px;
 }
 
-/* 還沒放圖表時（src 仍是 about:blank）顯示提示框 */
 .chart-placeholder {
   display: none;
   position: absolute;
@@ -452,7 +435,6 @@ a {
   margin-top: 8px;
 }
 
-/* 捲動的文字段落 */
 .step {
   min-height: 100vh;
   min-height: 100svh;
