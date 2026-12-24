@@ -11,9 +11,9 @@
   頁面骨架：
     ① Hero｜Hook
     ② 背景｜Setting
-    ③ Q1 描述現況     （故事的基準）
-    ④ Q2 比較差異     （出現轉折）
-    ⑤ Q3 趨勢或關係   （關鍵發現 Aha Moment）
+    ③ Q1 描述現況     （故事的基準：人口替代率）
+    ④ Q2 比較差異     （出現轉折：城鄉出生人口比較）
+    ⑤ Q3 趨勢或關係   （關鍵發現：出生人數長期趨勢）
     ⑥ 結論｜Next Steps
     ⑦ 資料來源與方法
 
@@ -27,7 +27,7 @@
   <!-- ✏️ 網頁標題 -->
   <title>少子化不只是生得少｜台灣人口結構資料敘事</title>
   <!-- ✏️ 網頁摘要（分享到社群時會顯示） -->
-  <meta name="description" content="從出生現況、縣市與世代差異到長期趨勢，拆解台灣少子化背後的結構轉折。">
+  <meta name="description" content="從人口替代率、城鄉出生人口比較到長期出生趨勢，拆解台灣少子化背後的結構轉折。">
   <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
@@ -58,7 +58,7 @@
         <!-- ✏️ -->
         <h2>為什麼少子化不是「以後的事」，而是現在的結構考題？</h2>
         <p>多數人對少子化的印象停留在「教室變空」或「以後沒人繳勞保」，但實際上它會同步改寫房市需求、醫療人力、大學退場速度與地方稅收。</p>
-        <p>本專題聚焦台灣本島與離島縣市的出生數、總生育率與年齡結構變化，帶你從現況一路看到轉折與關聯。</p>
+        <p>本專題聚焦台灣人口替代率、城鄉出生人口差異與出生人數長期趨勢，帶你從現況一路看到轉折與關聯。</p>
       </div>
     </section>
 
@@ -73,70 +73,48 @@
 
         <!-- 進度指示：目前看到第幾個問題，也可以點擊跳轉 -->
         <nav class="progress" aria-label="故事進度">
-          <button class="progress-dot is-active" type="button" data-target="0">Q1 現況</button>
-          <button class="progress-dot" type="button" data-target="1">Q2 差異</button>
+          <button class="progress-dot is-active" type="button" data-target="0">Q1 替代率</button>
+          <button class="progress-dot" type="button" data-target="1">Q2 城鄉比較</button>
           <button class="progress-dot" type="button" data-target="2">Q3 趨勢</button>
         </nav>
 
         <div class="graphic-stack">
 
-          <!-- 圖表 Q1：描述現況 -->
+          <!-- 圖表 Q1：人口替代率 -->
           <figure class="chart-slot is-active" data-slot="0">
-            <figcaption class="chart-kicker">Q1｜描述現況</figcaption>
-            <div class="chart-frame chart-frame--auto">
-              <iframe
-                src="https://datawrapper.dwcdn.net/KBtwf/3/"
-                title="Q1 圖表：台灣少子化現況（請替換為對應圖表）"
-                aria-label="台灣少子化現況圖表"
-                loading="lazy"
-                scrolling="no"
-                allowfullscreen></iframe>
-              <div class="chart-placeholder" aria-hidden="true">
-                <strong>Q1 圖表放這裡</strong>
-                <span>把 iframe 的 src 換成內嵌網址</span>
-                <code>https://datawrapper.dwcdn.net/…</code>
-              </div>
+            <figcaption class="chart-kicker">Q1｜人口替代率</figcaption>
+            <div class="chart-frame">
+              <img
+                src="https://i.postimg.cc/pXnpvBxz/birth.jpg"
+                alt="Q1 人口替代率與生育水準圖表"
+                loading="lazy">
             </div>
             <!-- ✏️ 圖表下方的小字：資料來源 -->
-            <p class="chart-note">資料來源：內政部戶政司／國發會（請填入最新年份）</p>
+            <p class="chart-note">資料來源：內政部戶政司／國發會（依最新統計年度更新）</p>
           </figure>
 
-          <!-- 圖表 Q2：比較差異 -->
+          <!-- 圖表 Q2：城鄉出生人口比較 -->
           <figure class="chart-slot" data-slot="1">
-            <figcaption class="chart-kicker">Q2｜比較差異</figcaption>
+            <figcaption class="chart-kicker">Q2｜城鄉出生人口比較</figcaption>
             <div class="chart-frame">
-              <!-- ✏️ -->
-              <iframe
-                src="https://flo.uri.sh/visualisation/31044948/embed"
-                title="Q2 圖表：各縣市與世代生育差異"
-                loading="lazy"
-                allowfullscreen></iframe>
-              <div class="chart-placeholder" aria-hidden="true">
-                <strong>Q2 圖表放這裡</strong>
-                <span>把 iframe 的 src 換成內嵌網址</span>
-                <code>https://flo.uri.sh/visualisation/…/embed</code>
-              </div>
+              <img
+                src="https://i.postimg.cc/fb7dNfcd/photo-(1).png"
+                alt="Q2 城鄉出生人口比較圖表"
+                loading="lazy">
             </div>
-            <p class="chart-note">資料來源：內政部人口統計資料庫（請填入最新年份）</p>
+            <p class="chart-note">資料來源：內政部人口統計資料庫（依最新統計年度更新）</p>
           </figure>
 
-          <!-- 圖表 Q3：趨勢或關係 -->
+          <!-- 圖表 Q3：出生人數長期趨勢 -->
           <figure class="chart-slot" data-slot="2">
-            <figcaption class="chart-kicker">Q3｜趨勢或關係</figcaption>
+            <figcaption class="chart-kicker">Q3｜趨勢</figcaption>
             <div class="chart-frame">
-              <!-- ✏️ -->
-              <iframe
-                src="about:blank"
-                title="Q3 圖表：出生數與結婚對數／晚婚年齡趨勢"
-                loading="lazy"
-                allowfullscreen></iframe>
-              <div class="chart-placeholder" aria-hidden="true">
-                <strong>Q3 圖表放這裡</strong>
-                <span>把 iframe 的 src 換成內嵌網址</span>
-                <code>https://datawrapper.dwcdn.net/…</code>
-              </div>
+              <img
+                src="https://i.postimg.cc/jjfXJfzz/chu-sheng-ji-si-wang-ren-shu-chu-sheng-ren-shu-20261224105145.jpg"
+                alt="Q3 出生及死亡人數中出生人數長期趨勢圖表"
+                loading="lazy">
             </div>
-            <p class="chart-note">資料來源：內政部／主計總處（請填入最新年份）</p>
+            <p class="chart-note">資料來源：內政部／國發會人口推估（1971 含以前不含金馬；2026 含以後為推估值）</p>
           </figure>
 
         </div>
@@ -145,39 +123,39 @@
       <!-- 捲動的文字段落：數量要和上面的 chart-slot 一樣 -->
       <div class="steps">
 
-        <!-- ③ Q1 描述現況：建立基準，「一般情況是這樣」 -->
+        <!-- ③ Q1 人口替代率：建立基準 -->
         <article class="step" data-step="0">
           <div class="step-card">
-            <p class="label">Q1｜描述現況</p>
+            <p class="label">Q1｜人口替代率</p>
             <!-- ✏️ 標題直接寫結論，不要寫「圖表一」 -->
-            <h2>台灣已長期處於超低生育率水位，人口替換缺口擴大</h2>
+            <h2>遠低於人口替代率：世代接班出現結構性缺口</h2>
             <!-- ✏️ 說明 -->
-            <p>先看整體基準：年出生數與總生育率（TFR）的位置，對照人口自然更替所需的約 2.1 水準，能立刻看出缺口有多深。</p>
+            <p>要讓人口在沒有大量移入的情況下維持穩定，通常需要約 2.1 的更替水準；當生育率長期落於其下，代表每一個新世代都比前一個世代更小。</p>
             <!-- ✏️ 轉場句：把讀者帶到下一個問題。這句最常被省略，但最重要 -->
-            <p class="transition">但是，全台灣的「不想生」都長得一樣嗎？</p>
+            <p class="transition">但是，全台各地的出生壓力都一樣嗎？還是城鄉早已分道揚鑣？</p>
           </div>
         </article>
 
-        <!-- ④ Q2 比較差異：出現轉折，「但是這裡不一樣」 -->
+        <!-- ④ Q2 城鄉出生人口比較：出現轉折 -->
         <article class="step" data-step="1">
           <div class="step-card">
-            <p class="label">Q2｜比較差異</p>
+            <p class="label">Q2｜城鄉出生人口比較</p>
             <!-- ✏️ -->
-            <h2>城鄉與世代落差明顯：不是沒人想生，而是條件不同</h2>
-            <p>比較不同縣市、所得或年齡層時，會出現兩條截然不同的壓力線：都會區卡在居住與工時，部分非六都則面臨青年外流與婚育池萎縮。</p>
+            <h2>城鄉出生人口比較：都會卡在成本，偏鄉卡在母體</h2>
+            <p>對照都市與非都市地區的出生人口，差異不只來自「想不想生」：都會區面臨房價、工時與托育排隊，非都會與偏鄉則因青年外流讓適婚育齡人口先一步縮水。</p>
             <!-- ✏️ 轉場句 -->
-            <p class="transition">這個差距是一直都存在，還是跟著婚育延後一起放大？</p>
+            <p class="transition">把視角拉長到數十年，這條曲線究竟是短期波動，還是不可逆的趨勢？</p>
           </div>
         </article>
 
-        <!-- ⑤ Q3 趨勢或關係：關鍵發現 Aha Moment -->
+        <!-- ⑤ Q3 趨勢：關鍵發現 Aha Moment -->
         <article class="step" data-step="2">
           <div class="step-card">
-            <p class="label">Q3｜趨勢或關係</p>
+            <p class="label">Q3｜趨勢</p>
             <!-- ✏️ -->
-            <h2>真正的瓶頸在「時間窗」：晚婚晚育讓回彈更難</h2>
-            <p>把多年時間軸疊在一起看，初婚與生育年齡後移會壓縮可生育年限，即便短期有政策刺激，也很難抵銷母體規模縮小帶來的慣性。</p>
-            <p>提醒：統計關聯不等於單一因果，房價、工時、育兒分工與制度信任通常同時作用。</p>
+            <h2>出生人數長期趨勢：生肖反彈退潮，推估曲線一路走低</h2>
+            <p>從 1970 年代至今的出生人數走勢可以看出，過去偶爾出現的生肖反彈已難以扭轉大方向；進入推估階段後，基數萎縮會讓回升難度倍增。</p>
+            <p>提醒：圖表呈現的是歷史與推估軌跡，實際變化仍會受婚姻結構、居住成本與政策延續性影響。</p>
           </div>
         </article>
 
@@ -192,57 +170,8 @@
         <p class="label">結論</p>
         <h2>所以呢？</h2>
         <!-- ✏️ 一句話的核心結論（Big Idea） -->
-        <p class="takeaway">少子化不只是生育意願問題，而是「敢不敢成家、能不能留下年輕人、撐不撐得住高齡社會」的連鎖反應。</p>
+        <p class="takeaway">少子化不只是生育意願問題，而是「人口替代率失衡、城鄉條件落差與長期基數下滑」疊加後的結構考題。</p>
         <!-- ✏️ 具體的下一步：給誰、做什麼 -->
         <ul class="next-steps">
           <li>
-            <strong>給中央與地方政策制定者</strong>
-            從一次性生育津貼轉向可預期的托育量能、彈性工時與可負擔居住支持，並同步規劃縮編後的教育與醫療資源配置。
-          </li>
-          <li>
-            <strong>給企業與職場管理者</strong>
-            檢視育嬰留停替代人力與升遷懲罰機制，讓「願意生、敢請假」不會變成職涯斷崖。
-          </li>
-        </ul>
-      </div>
-    </section>
-
-    <!-- ============================================================
-         ⑦ 資料來源與方法：網頁敘事的基本誠信
-         ============================================================ -->
-    <section class="block" id="sources">
-      <div class="block-inner sources">
-        <p class="label">資料來源與方法</p>
-
-        <!-- ✏️ 每張圖的來源與製作工具 -->
-        <h3>資料來源</h3>
-        <ul>
-          <li>Q1：內政部戶政司／國家發展委員會，最新統計年度，〈人口統計與推估資料〉，<a href="#">連結</a>。製作工具：Datawrapper</li>
-          <li>Q2：內政部人口統計資料庫，最新統計年度，〈各縣市出生與生育率指標〉，<a href="#">連結</a>。製作工具：Flourish</li>
-          <li>Q3：內政部／行政院主計總處，最新統計年度，〈婚姻、生育年齡與人口趨勢〉，<a href="#">連結</a>。製作工具：Datawrapper／Flourish</li>
-        </ul>
-
-        <!-- ✏️ -->
-        <h3>處理方式</h3>
-        <ul>
-          <li>統一年份與行政區口徑後，分別檢視總量（出生數）與結構指標（粗出生率、總生育率、年齡別分布），避免單看絕對值造成誤判。</li>
-        </ul>
-
-        <!-- ✏️ -->
-        <h3>限制</h3>
-        <ul>
-          <li>戶籍登記資料不等於實際居住地；且總量與比率受母體年齡結構影響大，需搭配期間效果與世代追蹤解讀。</li>
-        </ul>
-      </div>
-    </section>
-
-  </main>
-
-  <footer class="site-footer">
-    <!-- ✏️ 作者資訊 -->
-    <p>作者：○○○｜視覺設計期末作品｜2026</p>
-  </footer>
-
-  <script src="js/main.js"></script>
-</body>
-</html>
+            <strong>給中央與地方
